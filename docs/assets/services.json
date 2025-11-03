@@ -1,0 +1,20 @@
+
+{
+    "card1":{
+        "title": "Diseño y desarrollo Web",
+        "body": "Desarrollamos tu Web. El diseño responsivo garantiza la visualización y navegabilidad desde cualquier dispositivo."
+    },
+    "card2":{
+        "title": "Redacción de textos SEO",
+        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore."
+    },
+    "card3":{
+        "title": "Modernizado y optimización",
+        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore."
+    },
+    "card4":{
+        "title": "Sistemas",
+        "body": "Creamos sistemas administrativos de tu negocio, realizamos mejoras a sistemas existentes."
+    }
+}
+
